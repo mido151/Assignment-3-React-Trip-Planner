@@ -1,0 +1,40 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-navy: #1b2a4a;
+  --color-navy-deep: #111b30;
+  --color-navy-soft: #24365c;
+  --color-cream: #f6efdf;
+  --color-paper: #fffcf4;
+  --color-stamp: #a3302a;
+  --color-stamp-light: #f0a59a;
+  --color-gold: #d4ad3a;
+  --color-ink: #1d2230;
+  --color-muted: #545b68;
+  --color-muted-dark: #bcc4d4;
+  --color-ok: #23704a;
+  --font-display: Georgia, 'Times New Roman', serif;
+  --font-sans: system-ui, 'Segoe UI', Roboto, Arial, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-cream font-sans text-ink dark:bg-navy-deep dark:text-cream;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-gold);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation: none !important;
+      transition: none !important;
+    }
+  }
+}

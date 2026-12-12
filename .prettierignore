@@ -1,0 +1,4 @@
+dist
+docs
+public/mockServiceWorker.js
+package-lock.json
