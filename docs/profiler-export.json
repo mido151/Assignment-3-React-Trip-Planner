@@ -1,0 +1,132 @@
+{
+  "tool": "React <Profiler id=\"ItineraryBoard\"> onRender callback (development build)",
+  "dataset": "520 activities in 11 day columns (Seed 500+ button)",
+  "note": "actualDuration = ms spent rendering with memoization; baseDuration = estimated ms to render the whole subtree without any memoization",
+  "scenarios": [
+    {
+      "name": "Type \"museum\" in search (6 key presses)",
+      "commits": [
+        {
+          "id": "ItineraryBoard",
+          "phase": "update",
+          "actualDuration": 14.4,
+          "baseDuration": 95.6,
+          "at": 1742
+        },
+        {
+          "id": "ItineraryBoard",
+          "phase": "update",
+          "actualDuration": 17.3,
+          "baseDuration": 17,
+          "at": 1853
+        },
+        {
+          "id": "ItineraryBoard",
+          "phase": "update",
+          "actualDuration": 14.6,
+          "baseDuration": 14.6,
+          "at": 1959
+        },
+        {
+          "id": "ItineraryBoard",
+          "phase": "update",
+          "actualDuration": 15,
+          "baseDuration": 14.8,
+          "at": 2057
+        },
+        {
+          "id": "ItineraryBoard",
+          "phase": "update",
+          "actualDuration": 9.7,
+          "baseDuration": 9.5,
+          "at": 2155
+        },
+        {
+          "id": "ItineraryBoard",
+          "phase": "update",
+          "actualDuration": 14.5,
+          "baseDuration": 14.5,
+          "at": 2256
+        }
+      ]
+    },
+    {
+      "name": "Edit the cost of one card",
+      "commits": [
+        {
+          "id": "ItineraryBoard",
+          "phase": "update",
+          "actualDuration": 4.4,
+          "baseDuration": 150.1,
+          "at": 4114
+        },
+        {
+          "id": "ItineraryBoard",
+          "phase": "update",
+          "actualDuration": 2.7,
+          "baseDuration": 151.8,
+          "at": 4418
+        },
+        {
+          "id": "ItineraryBoard",
+          "phase": "update",
+          "actualDuration": 0.8,
+          "baseDuration": 150.8,
+          "at": 4435
+        },
+        {
+          "id": "ItineraryBoard",
+          "phase": "update",
+          "actualDuration": 4.8,
+          "baseDuration": 148,
+          "at": 4486
+        },
+        {
+          "id": "ItineraryBoard",
+          "phase": "update",
+          "actualDuration": 4.2,
+          "baseDuration": 147.6,
+          "at": 5229
+        }
+      ]
+    },
+    {
+      "name": "Drag one card to another day",
+      "commits": [
+        {
+          "id": "ItineraryBoard",
+          "phase": "update",
+          "actualDuration": 1.4,
+          "baseDuration": 146.9,
+          "at": 5821
+        },
+        {
+          "id": "ItineraryBoard",
+          "phase": "update",
+          "actualDuration": 19.5,
+          "baseDuration": 139.6,
+          "at": 5849
+        },
+        {
+          "id": "ItineraryBoard",
+          "phase": "update",
+          "actualDuration": 3.1,
+          "baseDuration": 139.5,
+          "at": 6574
+        }
+      ]
+    },
+    {
+      "name": "Click the Food tag filter",
+      "commits": [
+        {
+          "id": "ItineraryBoard",
+          "phase": "update",
+          "actualDuration": 138.1,
+          "baseDuration": 115.8,
+          "at": 7261
+        }
+      ]
+    }
+  ]
+}

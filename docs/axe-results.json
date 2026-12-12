@@ -1,0 +1,26 @@
+[
+  {
+    "label": "board light",
+    "violations": [],
+    "badCount": 0,
+    "passes": 45
+  },
+  {
+    "label": "board dark",
+    "violations": [],
+    "badCount": 0,
+    "passes": 45
+  },
+  {
+    "label": "edit modal",
+    "violations": [],
+    "badCount": 0,
+    "passes": 46
+  },
+  {
+    "label": "seeded board",
+    "violations": [],
+    "badCount": 0,
+    "passes": 45
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Type \"museum\" in search (6 key presses)",
+    "commits": 6,
+    "actual": 14.25,
+    "base": 27.666666666666668,
+    "maxActual": 17.3
+  },
+  {
+    "name": "Edit the cost of one card",
+    "commits": 5,
+    "actual": 3.38,
+    "base": 149.66000000000003,
+    "maxActual": 4.8
+  },
+  {
+    "name": "Drag one card to another day",
+    "commits": 3,
+    "actual": 8,
+    "base": 142,
+    "maxActual": 19.5
+  },
+  {
+    "name": "Click the Food tag filter",
+    "commits": 1,
+    "actual": 138.1,
+    "base": 115.8,
+    "maxActual": 138.1
+  }
+]
